@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+.languages {
+  display: flex;
+  justify-content: center;
+  text-decoration-line: underline;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  padding: 200px 420px 0;
+}
+header {
+  text-align: center;
+  padding: 40px 0 20px;
+}
+h1 {
+  font-size: 64px;
+  margin-bottom: 8px;
+  font-family:Cinzel Decorative;
+  
+}
+p{
+  font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+  font-family:Cinzel Decorative;
+}
+h4 {
+  margin-bottom: 4px;
+  font-family:Arial, Helvetica, sans-serif;
+  font-style: italic;
+}
+.container {
+  width: 80%;
+  height: 500px;
+  display: flex;
+  margin: 15px auto;
+  justify-content: center;
+  position: relative;
+}
+.row {
+  width: 100%;
+  display: flex;
+}
+.col {
+
+  width: calc(100% / 12 * 6);
+}
+.card {
+  width: 100%;
+  padding: 5px;
+  position: relative;
+}
+.col2-footer {
+  width: 700px;
+  height: 110px;
+  position: relative;
+}
+.numberbox {
+  width: 50px;
+  height: 40px;
+  position: absolute;
+  top: 25px;
+  left: 50px;
+  font-size: large;
+  padding: 17px;
+}
+.radio {
+  width: 130px;
+  height: 70%;
+  position: absolute;
+  left: 170px;
+  font-size: larger;
+}
+.checkbox {
+  height: 40px;
+  width: 190px;
+  position: absolute;
+  right: 60px;
+  display: inline-flex;
+  gap: 4px;
+  font-size: large;
+}
+.gbutton {
+  width: 170px;
+  height: 35px;
+  position: absolute;
+  top: 45px;
+  right: 60px;
+  border-radius: 6px;
+}
+.container2 {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;  
+  gap: 30px;              
+  justify-content: flex-start;
+  align-items: stretch;    
+}
+.translations{
+  padding: 0px 350px;
+}
+.pic p{
+  padding: 20px 30px;
+}
+.pic{
+  padding: 0px 400px;
+}
+.line {
+    width: 100%;
+    height: 1px;
+    background: #d9d9d9;
+    background: linear-gradient(90deg, rgba(217, 217, 217, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(255, 255, 255, 1) 100%);
+}
+.line-l {
+   padding:2%;
+}
+.plang{
+  padding: 0 490px;
+}
+.plang a{
+padding: 2px 5px;
+}
+footer{
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  flex-direction: column;
+  padding: 0 800px;
+}
+
